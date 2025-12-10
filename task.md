@@ -11,14 +11,23 @@
     - [x] Initialize `examples/classic`
     - [x] Initialize `examples/phone`
     - [x] Create `ia` documentation folder
+    - [x] Restructure Repository (Split `vylos` and `ia` into separate git repos, clean history)
 - [ ] Core Framework Implementation
     - [ ] **CLI & Build System**
         - [ ] Implement `vylos` CLI (dev/build commands)
         - [ ] Implement "Shadowing" Vite Plugin/Config
     - [ ] **Engine Logic**
-        - [ ] Time System
-        - [ ] Flag/State System (Pinia)
-        - [ ] Event Evaluator
+        - [ ] **Core Architecture Design**
+            - [ ] Evaluate **JIT (Snapshots)** vs **Simulation (Look-ahead)**
+            - [ ] *Goal: Fix V1 issues with "Go Back/Next" and Event Boundaries*
+            - [ ] Define `ActionExecutor` strategy based on decision
+            - [ ] Define `HistoryManager` strategy
+        - [ ] **Time System**
+            - [ ] Core Day/Time logic (Date object wrapper)
+            - [ ] Configurable cycles (Sleep/Wake schedules)
+        - [ ] **State Management** (Pinia)
+            - [ ] `GameState` Store (Persistent: Player, Loc, Time, Flags)
+            - [ ] `EngineState` Store (Transient: UI state, choices, visuals)
         - [ ] i18n Setup
     - [ ] **Default UI**
         - [ ] Main Menu
