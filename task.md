@@ -1,0 +1,32 @@
+# Project: Vylos (Vue Sandbox VN Framework)
+
+- [/] Requirements Gathering
+    - [x] Initial project vision
+    - [x] Tech stack selection (Vue 3, Pinia, TS, Vite, Tailwind)
+    - [x] Architecture Review (Shadowing System)
+    - [x] Project Naming (Vylos)
+- [x] Project Initialization
+    - [x] Setup pnpm monorepo
+    - [x] Initialize `packages/core`
+    - [x] Initialize `examples/classic`
+    - [x] Initialize `examples/phone`
+    - [x] Create `ia` documentation folder
+- [ ] Core Framework Implementation
+    - [ ] **CLI & Build System**
+        - [ ] Implement `vylos` CLI (dev/build commands)
+        - [ ] Implement "Shadowing" Vite Plugin/Config
+    - [ ] **Engine Logic**
+        - [ ] Time System
+        - [ ] Flag/State System (Pinia)
+        - [ ] Event Evaluator
+        - [ ] i18n Setup
+    - [ ] **Default UI**
+        - [ ] Main Menu
+        - [ ] Save/Load Screen
+        - [ ] Viewport / Dialogue Box
+- [ ] Sample Creation
+    - [ ] **Classic Sample** (House/Neighbor)
+    - [ ] **Phone Sample** (App Interface)
+- [ ] Verification
+    - [ ] Test Overrides (Shadowing)
+    - [ ] Test Build Output (HTML + Assets)
